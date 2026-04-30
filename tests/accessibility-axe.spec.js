@@ -91,7 +91,4 @@ test.describe('Accessibility Testing with Playwright and Axe', () => { // 2
     expect(accessibilityScanResults.violations).toEqual([]);
   });
 
-
-
-
 });
